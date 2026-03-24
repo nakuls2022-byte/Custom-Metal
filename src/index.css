@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display Pro';
+  font-weight: 400;
+  font-style: normal;
+  src: local('Neue Haas Grotesk Display Pro 55 Roman'), local('NeueHaasGroteskDisplayPro-55Roman');
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display Pro';
+  font-weight: 500;
+  font-style: normal;
+  src: local('Neue Haas Grotesk Display Pro 65 Medium'), local('NeueHaasGroteskDisplayPro-65Medium');
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display Pro';
+  font-weight: 700;
+  font-style: normal;
+  src: local('Neue Haas Grotesk Display Pro 75 Bold'), local('NeueHaasGroteskDisplayPro-75Bold');
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 500;
+  font-style: normal;
+  src: local('Neue Haas Grotesk Text Pro 65 Medium'), local('NeueHaasGroteskTextPro-65Medium');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
